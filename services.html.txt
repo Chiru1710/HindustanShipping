@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Services — Hindustan Shipping Agency</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Hindustan Shipping Agency">
+        <svg width="40" height="40" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+          <circle cx="50" cy="50" r="44" stroke="currentColor" stroke-width="6" fill="none"/>
+          <path d="M20 68 L50 36 L80 68" stroke="currentColor" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand">Hindustan Shipping Agency</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle3" aria-expanded="false" aria-controls="mainNav3">
+        <span class="hamburger"></span>
+        <span class="sr-only">Toggle navigation</span>
+      </button>
+
+      <nav id="mainNav3" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html" class="active">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-intro">
+      <h1>Our Services</h1>
+      <p>Comprehensive shipping services tailored to your vessel and cargo requirements.</p>
+    </section>
+
+    <section class="services-list">
+      <article class="service">
+        <h3>Port Agency & Husbandry</h3>
+        <p>Complete port call management — berthing, port dues, documentation, local vendor coordination and husbandry services.</p>
+      </article>
+
+      <article class="service">
+        <h3>Crew Logistics</h3>
+        <p>Crew change handling, medical assistance, visas, accommodation and transport coordination.</p>
+      </article>
+
+      <article class="service">
+        <h3>Bunkering & Supplies</h3>
+        <p>Reliable suppliers, competitive pricing and supervised delivery with quality checks.</p>
+      </article>
+
+      <article class="service">
+        <h3>Cargo Operations</h3>
+        <p>Supervision of loading/discharging, special handling for project and hazardous cargo, stevedoring coordination.</p>
+      </article>
+
+      <article class="service">
+        <h3>Customs & Documentation</h3>
+        <p>Assistance with port customs clearance, ATA/IMO documentation and compliance management.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand-col">
+        <a class="logo small" href="index.html" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+            <circle cx="50" cy="50" r="44" stroke="currentColor" stroke-width="6" fill="none"/>
+            <path d="M20 68 L50 36 L80 68" stroke="currentColor" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Hindustan Shipping Agency</span>
+        </a>
+        <p class="muted">Reliable marine logistics & port agency across India.</p>
+      </div>
+
+      <div class="links-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="contact-col">
+        <h4>Contact</h4>
+        <address>
+          <a href="tel:+911234567890">+91 12 3456 7890</a><br/>
+          <a href="mailto:info@hindustanshipping.com">info@hindustanshipping.com</a>
+        </address>
+      </div>
+    </div>
+
+    <div class="container copyright">
+      <small>© <span id="year3"></span> Hindustan Shipping Agency. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      var btn = document.getElementById('navToggle3');
+      var nav = document.getElementById('mainNav3');
+      btn.addEventListener('click', function(){
+        var expanded = this.getAttribute('aria-expanded') === 'true';
+        this.setAttribute('aria-expanded', (!expanded).toString());
+        nav.classList.toggle('open');
+      });
+      document.getElementById('year3').textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>

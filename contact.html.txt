@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Hindustan Shipping Agency</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Hindustan Shipping Agency">
+        <svg width="40" height="40" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+          <circle cx="50" cy="50" r="44" stroke="currentColor" stroke-width="6" fill="none"/>
+          <path d="M20 68 L50 36 L80 68" stroke="currentColor" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand">Hindustan Shipping Agency</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle4" aria-expanded="false" aria-controls="mainNav4">
+        <span class="hamburger"></span>
+        <span class="sr-only">Toggle navigation</span>
+      </button>
+
+      <nav id="mainNav4" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container contact-page">
+    <section class="page-intro">
+      <h1>Contact Operations</h1>
+      <p>Get in touch with our operations team for vessel calls, quotes, and urgent assistance.</p>
+    </section>
+
+    <section class="contact-grid">
+      <div class="contact-card">
+        <h3>Operations (24/7)</h3>
+        <p><strong>Phone:</strong> <a href="tel:+911234567890">+91 12 3456 7890</a></p>
+        <p><strong>Email:</strong> <a href="mailto:ops@hindustanshipping.com">ops@hindustanshipping.com</a></p>
+        <p><strong>Offices:</strong> Chennai · Mumbai · Kolkata</p>
+      </div>
+
+      <form id="contactForm" action="mailto:info@hindustanshipping.com" method="post" enctype="text/plain" class="contact-form" onsubmit="return validateForm();">
+        <h3>Request a Quote / Message</h3>
+        <label for="name">Full name</label>
+        <input id="name" name="name" type="text" placeholder="Your full name" required />
+        <label for="company">Company (optional)</label>
+        <input id="company" name="company" type="text" placeholder="Company name" />
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required />
+        <label for="phone">Phone</label>
+        <input id="phone" name="phone" type="tel" placeholder="+91 9XXXXXXXXX" />
+        <label for="message">Message / Details</label>
+        <textarea id="message" name="message" rows="6" placeholder="Vessel name, ETA, cargo details..." required></textarea>
+        <div class="form-actions">
+          <button class="btn" type="submit">Send Message</button>
+          <button class="btn btn-outline" type="reset">Reset</button>
+        </div>
+        <p class="muted small">Or email us at <a href="mailto:info@hindustanshipping.com">info@hindustanshipping.com</a></p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand-col">
+        <a class="logo small" href="index.html" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+            <circle cx="50" cy="50" r="44" stroke="currentColor" stroke-width="6" fill="none"/>
+            <path d="M20 68 L50 36 L80 68" stroke="currentColor" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Hindustan Shipping Agency</span>
+        </a>
+        <p class="muted">Reliable marine logistics & port agency across India.</p>
+      </div>
+
+      <div class="links-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="index.html">Home</a></li>
+        </ul>
+      </div>
+
+      <div class="contact-col">
+        <h4>Contact</h4>
+        <address>
+          <a href="tel:+911234567890">+91 12 3456 7890</a><br/>
+          <a href="mailto:info@hindustanshipping.com">info@hindustanshipping.com</a>
+        </address>
+      </div>
+    </div>
+
+    <div class="container copyright">
+      <small>© <span id="year4"></span> Hindustan Shipping Agency. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      var btn = document.getElementById('navToggle4');
+      var nav = document.getElementById('mainNav4');
+      btn.addEventListener('click', function(){
+        var expanded = this.getAttribute('aria-expanded') === 'true';
+        this.setAttribute('aria-expanded', (!expanded).toString());
+        nav.classList.toggle('open');
+      });
+      document.getElementById('year4').textContent = new Date().getFullYear();
+    })();
+
+    function validateForm() {
+      var name = document.getElementById('name').value.trim();
+      var email = document.getElementById('email').value.trim();
+      var message = document.getElementById('message').value.trim();
+      if (!name || !email || !message) {
+        alert('Please fill name, email and message.');
+        return false;
+      }
+      return true;
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hindustan Shipping Agency — Reliable Marine Logistics</title>
+  <meta name="description" content="Hindustan Shipping Agency — port agencies, vessel operations, cargo handling and marine logistics across India." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Hindustan Shipping Agency">
+        <!-- Inline minimal SVG logo -->
+        <svg width="40" height="40" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+          <circle cx="50" cy="50" r="44" stroke="currentColor" stroke-width="6" fill="none"/>
+          <path d="M20 68 L50 36 L80 68" stroke="currentColor" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand">Hindustan Shipping Agency</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">
+        <span class="hamburger"></span>
+        <span class="sr-only">Toggle navigation</span>
+      </button>
+
+      <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <h1>Trusted Marine Logistics & Port Agency</h1>
+          <p>End-to-end vessel & cargo handling, port agency services and customized shipping solutions across Indian ports.</p>
+          <p class="cta-row">
+            <a class="btn" href="contact.html">Get A Quote</a>
+            <a class="btn btn-outline" href="services.html">Our Services</a>
+          </p>
+        </div>
+        <div class="hero-media" aria-hidden="true">
+          <!-- Placeholder decorative image -->
+          <img src="assets/ship-placeholder.jpg" alt="Cargo ship at port" />
+        </div>
+      </div>
+    </section>
+
+    <section class="features container">
+      <article class="feature">
+        <h3>Port Agency</h3>
+        <p>Local representation for vessels, customs facilitation and coordinated port calls to reduce berth times.</p>
+      </article>
+      <article class="feature">
+        <h3>Vessel Operations</h3>
+        <p>Efficient arrival, bunkering, husbandry services and crew logistics with 24/7 support.</p>
+      </article>
+      <article class="feature">
+        <h3>Cargo Handling</h3>
+        <p>Specialized handling for breakbulk, container, project cargo and hazardous consignments following safety standards.</p>
+      </article>
+    </section>
+
+    <section class="about-preview">
+      <div class="container about-inner">
+        <div>
+          <h2>Why choose Hindustan Shipping Agency?</h2>
+          <p>With decades of maritime experience and a network of trusted local partners, we optimize port stay, reduce costs, and ensure compliance — so vessels and cargo keep moving.</p>
+          <a class="btn" href="about.html">Learn More</a>
+        </div>
+        <div class="stats">
+          <div><strong>1500+</strong><span>Port Calls Handled</span></div>
+          <div><strong>24/7</strong><span>Operations Support</span></div>
+          <div><strong>50+</strong><span>Ports Covered</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials container">
+      <h2>What our clients say</h2>
+      <blockquote>
+        “Hindustan Shipping Agency handled our project cargo flawlessly — professional, timely, and cost-effective.”
+        <cite>— M. Reddy, Project Logistics Manager</cite>
+      </blockquote>
+    </section>
+
+    <section class="contact-cta container">
+      <h2>Ready to schedule a vessel or request a quote?</h2>
+      <p>Contact our operations team anytime — we’ll respond quickly.</p>
+      <a class="btn" href="contact.html">Contact Operations</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand-col">
+        <a class="logo small" href="index.html" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+            <circle cx="50" cy="50" r="44" stroke="currentColor" stroke-width="6" fill="none"/>
+            <path d="M20 68 L50 36 L80 68" stroke="currentColor" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Hindustan Shipping Agency</span>
+        </a>
+        <p class="muted">Reliable marine logistics & port agency across India.</p>
+      </div>
+
+      <div class="links-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="contact-col">
+        <h4>Contact</h4>
+        <address>
+          Hindustan Shipping Agency<br/>
+          Chennai / Mumbai / Kolkata (operations)<br/>
+          <a href="tel:+911234567890">+91 12 3456 7890</a><br/>
+          <a href="mailto:info@hindustanshipping.com">info@hindustanshipping.com</a>
+        </address>
+      </div>
+    </div>
+
+    <div class="container copyright">
+      <small>© <span id="year"></span> Hindustan Shipping Agency. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script>
+    // small script for nav toggle and year
+    (function(){
+      var btn = document.getElementById('navToggle');
+      var nav = document.getElementById('mainNav');
+      btn.addEventListener('click', function(){
+        var expanded = this.getAttribute('aria-expanded') === 'true';
+        this.setAttribute('aria-expanded', (!expanded).toString());
+        nav.classList.toggle('open');
+      });
+
+      document.getElementById('year').textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>
